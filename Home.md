@@ -23,5 +23,5 @@ Afinal-FinalActivity，Activity继承FinalActivity，不用findViewById 和seton
         KLog.D("btn_finalActivityClick"+"测试 成功");
         btn_finalActivity.setText("测试 成功");
     }
-}
+      }
 
