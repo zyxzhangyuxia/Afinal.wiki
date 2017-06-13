@@ -6,7 +6,8 @@ Afinal-FinalActivity，Activity继承FinalActivity，不用findViewById 和seton
 
 
 
-public class MainActivity extends FinalActivity {
+
+      public class MainActivity extends FinalActivity {
 
     @ViewInject(id = R.id.btn_finalActivity,click = "btn_finalActivityClick")
     Button btn_finalActivity;
